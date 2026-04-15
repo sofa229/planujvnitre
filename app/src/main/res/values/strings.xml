@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Planuj v Nitre</string>
+
+    <string-array name="gender_options">
+        <item>Vyber pohlavie</item>
+        <item>Muž</item>
+        <item>Žena</item>
+        <item>Iné</item>
+    </string-array>
+</resources>

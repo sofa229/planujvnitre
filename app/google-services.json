@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "431248999578",
+    "project_id": "planuj-v-nitre",
+    "storage_bucket": "planuj-v-nitre.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431248999578:android:db85d02b5d70463374cb23",
+        "android_client_info": {
+          "package_name": "sk.ukd.planujvnitre"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431248999578-v48tscrk56jqsut3fsh8sijfs1v7cfgn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "sk.ukd.planujvnitre",
+            "certificate_hash": "fa1d600507eeb954c74f52ae33ca70cc07643fae"
+          }
+        },
+        {
+          "client_id": "431248999578-rpofbh2eof5gub5donhs1ujc4gv8d54i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJoM8nWemnAUdxWv8t29whQFBld---vTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431248999578-rpofbh2eof5gub5donhs1ujc4gv8d54i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

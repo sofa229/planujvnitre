@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KATEGÓRIA"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+
+        <CheckBox android:id="@+id/cbSport" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sport" />
+        <CheckBox android:id="@+id/cbKreativna" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kreatívna činnosť" />
+        <CheckBox android:id="@+id/cbWellness" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wellness" />
+        <CheckBox android:id="@+id/cbTanec" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tanec" />
+        <CheckBox android:id="@+id/cbGastro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gastro" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DÁTUM"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <CheckBox android:id="@+id/cbTyzdent" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tento týždeň" />
+        <CheckBox android:id="@+id/cbMesiac" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tento mesiac" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CENA"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <CheckBox android:id="@+id/cbZadarmo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Zadarmo" />
+        <CheckBox android:id="@+id/cbDo10" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Do 10€" />
+        <CheckBox android:id="@+id/cbDo20" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Do 20€" />
+
+    </LinearLayout>
+</ScrollView>

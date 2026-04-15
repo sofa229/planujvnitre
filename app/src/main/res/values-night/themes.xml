@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PlanujVNitre" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/btn_text_color</item>
+        <item name="materialButtonStyle">@style/WhiteButton</item>
+    </style>
+
+    <style name="WhiteButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/btn_text_color</item>
+        <item name="android:fontFamily">sans-serif-smallcaps</item>
+    </style>
+</resources>
